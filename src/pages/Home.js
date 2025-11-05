@@ -22,6 +22,7 @@ export default function Home() {
   };
 
   return (
+    <div className="custom-gray">
     <div className="container">
       <div className="py-4">
         <table className="table border shadow">
@@ -37,15 +38,15 @@ export default function Home() {
           <tbody>
             {users.map((user, index) => (
               <tr>
-                <th scope="row" key={index}>
+                <th scope="row" key={index} className="custom-white">
                   {index + 1}
                 </th>
-                <td>{user.name}</td>
-                <td>{user.username}</td>
-                <td>{user.email}</td>
+                <td className="custom-white">{user.name}</td>
+                <td className="custom-white">{user.username}</td>
+                <td className="custom-white">{user.email}</td>
                 <td>
                   <Link
-                    className="btn btn-primary mx-2"
+                    className="btn btn-success mx-2"
                     to={`/viewuser/${user.id}`}
                   >
                     View
@@ -68,6 +69,7 @@ export default function Home() {
           </tbody>
         </table>
       </div>
+    </div>
     </div>
   );
 }

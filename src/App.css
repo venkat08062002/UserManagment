@@ -21,7 +21,7 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: rgba(195, 0, 0, 0.712);
 }
 
 .App-link {
@@ -36,3 +36,15 @@
     transform: rotate(360deg);
   }
 }
+.custom-black {
+  background-color: black !important;
+}
+
+.custom-gray {
+  background-color: gray !important;
+  color: white;
+}
+.custom-white {
+  color: white;
+}
+
